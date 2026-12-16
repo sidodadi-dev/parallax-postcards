@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parallax Postcards — a spot-the-difference atlas</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game-canvas" width="1280" height="720" tabindex="0"
+    aria-label="Parallax Postcards spot-the-difference game canvas"></canvas>
+  <p id="fallback">Parallax Postcards needs JavaScript and a canvas. Two near-identical
+  postcards appear side by side; click every difference you can find before the
+  counter reaches zero. Keys: H hint, P pause, M mute, G lens, arrows + Enter to guess.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

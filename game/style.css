@@ -1,0 +1,36 @@
+/* Parallax Postcards — page shell: a corkboard desk the postcard atlas sits on. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; min-height: 100%; }
+body {
+  background:
+    radial-gradient(circle at 18% 22%, rgba(233, 180, 76, 0.20), transparent 42%),
+    radial-gradient(circle at 84% 78%, rgba(23, 126, 122, 0.22), transparent 46%),
+    repeating-linear-gradient(45deg, #2b3a42 0 14px, #27363f 14px 28px);
+  font-family: Georgia, "Times New Roman", serif;
+  color: #f6ecd7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  overflow: hidden;
+}
+#stage { position: relative; width: min(1280px, 100vw, 177.78vh); flex: none; }
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1280 / 720;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 4px 18px rgba(0, 0, 0, 0.45);
+  outline: none;
+  cursor: crosshair;
+  background: #f3e7cd;
+}
+#game-canvas:focus-visible { box-shadow: 0 0 0 3px #e9b44c, 0 24px 70px rgba(0, 0, 0, 0.55); }
+#fallback {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
